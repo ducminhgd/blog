@@ -17,6 +17,8 @@
   - [Greenland sharks can live for more than 400 years](./2026/20261128_daily-fact.md)
 
 - 2026
+  - [Quotes of the day](./2026/quotes-of-the-day.md)
+  - [Facts of the day](./2026/fact-of-the-day.md)
   - [Manager hay Tech Lead? Hay là một phiên bản mới?](./2026/20260328_manager-hay-lead.md)
   - [Kinh nghiệm về ERP](./2026/20260823_Kinh-nghiem-ve-ERP.md)
   - [Daily Engineering Challenge #03 — The PostgreSQL Query That Suddenly Became 100x Slower](./2026/20261126_eng-challenge-03.md)
