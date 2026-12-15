@@ -20,3 +20,19 @@ For example:
 The objective is not to build a perfect model. It is to build a model that captures the important properties of the problem and supports good decisions.
 
 **Practical takeaway:** Know the assumptions and limitations of your models. Improve them when those limitations affect your decisions.
+
+## 2026-12-15
+
+> “The purpose of computing is insight, not numbers.”
+
+— **Richard W. Hamming**, from the preface to *Numerical Methods for Scientists and Engineers* (1962). The quotation is also documented by the IEEE Computer Society's Computer Pioneers archive.
+
+**Reflection**
+
+Metrics, benchmark scores, query counts, and dashboards are instruments. They are not the outcome.
+
+A system can process more requests per second while becoming less reliable. A team can close more tickets while delivering less user value. A database can have excellent query latency while answering the wrong business question.
+
+Use measurements to understand a system and make decisions. Do not optimize a metric after it has stopped representing the goal.
+
+**Practical takeaway:** For every metric, state the decision or insight it is meant to support.
