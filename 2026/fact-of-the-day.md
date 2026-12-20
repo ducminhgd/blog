@@ -21,6 +21,39 @@ Apollo astronauts deployed arrays of corner-cube retroreflectors on the Moon. Th
 The experiment is called **lunar laser ranging**. It continues to provide data about the Moon's orbit and rotation, the Earth–Moon system, and tests of gravitational physics. NASA reports that modern measurements can reach millimeter-scale precision.
 
 **Why it works:** The measurement is based on elapsed time, not on estimating the Moon's apparent size or position in a photograph.
+
+## 2026-12-16
+
+**A day on Venus is longer than a year on Venus.**
+
+Venus takes about 243 Earth days to complete one rotation relative to the distant stars, but it takes about 225 Earth days to orbit the Sun.
+
+Venus also rotates in the opposite direction to most planets in the Solar System. Its slow retrograde rotation makes its solar day—the interval from one sunrise to the next—about 117 Earth days.
+
+## 2026-12-17
+
+**Water expands when it freezes, which makes ordinary ice less dense than liquid water.**
+
+The hydrogen bonds in ice hold water molecules in an open crystal structure. This structure occupies more volume than the same mass of liquid water.
+
+That is why ice floats. It also helps lakes freeze from the surface downward, leaving liquid water below where aquatic organisms can survive during cold periods.
+
+## 2026-12-18
+
+**A teaspoon of neutron-star material would have a mass of roughly a billion tonnes on Earth.**
+
+Neutron stars are the collapsed cores of massive stars. Their matter is compressed to extraordinary densities: a star with more mass than the Sun can fit into a sphere only about 20 kilometres across.
+
+The teaspoon comparison is an illustration of average density, not a practical sample that could be scooped up and brought to Earth. Neutron-star matter would not remain in the same state outside the star's extreme gravitational environment.
+
+## 2026-12-19
+
+**A blue whale's heart can weigh several hundred kilograms.**
+
+The blue whale is the largest animal known to have lived. Its heart is correspondingly enormous, weighing on the order of 180 kilograms in large individuals.
+
+The heart pumps blood through a body that can exceed 25 metres in length. Exact measurements vary by animal and source; the commonly cited figure is an approximate scale, not a fixed value for every blue whale.
+
 ## 2026-12-20
 
 **Saturn's average density is lower than the density of water.**
