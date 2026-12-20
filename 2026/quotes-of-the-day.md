@@ -36,3 +36,16 @@ A system can process more requests per second while becoming less reliable. A te
 Use measurements to understand a system and make decisions. Do not optimize a metric after it has stopped representing the goal.
 
 **Practical takeaway:** For every metric, state the decision or insight it is meant to support.
+## 2026-12-20
+
+> “Simplicity is prerequisite for reliability.”
+
+— **Edsger W. Dijkstra**, computer scientist.
+
+**Explanation**
+
+Complexity creates more states, interactions, and failure modes to reason about. A design with fewer moving parts is often easier to test, operate, debug, and change.
+
+This does not mean choosing the shortest code or removing necessary safeguards. It means avoiding accidental complexity: duplicated sources of truth, unnecessary abstractions, hidden coupling, and configuration that nobody can explain.
+
+**Practical takeaway:** Prefer the simplest design that satisfies the actual requirements. Add complexity only when a concrete need justifies its ongoing cost.
