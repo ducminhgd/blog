@@ -106,3 +106,17 @@ Complexity creates more states, interactions, and failure modes to reason about.
 This does not mean choosing the shortest code or removing necessary safeguards. It means avoiding accidental complexity: duplicated sources of truth, unnecessary abstractions, hidden coupling, and configuration that nobody can explain.
 
 **Practical takeaway:** Prefer the simplest design that satisfies the actual requirements. Add complexity only when a concrete need justifies its ongoing cost.
+
+## 2026-12-21
+
+> “I am no bird; and no net ensnares me: I am a free human being with an independent will.”
+
+— **Charlotte Brontë**, *Jane Eyre* (1847), Chapter 23.
+
+**Explanation**
+
+Jane speaks against being treated as someone whose identity and choices can be defined by another person. The statement asserts equal human worth and the right to exercise independent judgment.
+
+Its force is not simply rebellion. It is a claim that affection and respect cannot require the surrender of personhood. Relationships are healthier when both people retain agency, voice, and dignity.
+
+**Practical takeaway:** Respect does not mean control. A sound relationship leaves room for another person's independent judgment.

@@ -61,3 +61,11 @@ The heart pumps blood through a body that can exceed 25 metres in length. Exact 
 Saturn's mean density is about 0.69 grams per cubic centimetre, while liquid water is about 1 gram per cubic centimetre under ordinary conditions.
 
 This is an average across the entire planet, not the density of a solid surface. Saturn is a gas giant; it has no ordinary solid surface on which an object could simply rest. The comparison is a useful reminder that a planet's enormous size does not automatically mean its average density is high.
+
+## 2026-12-21
+
+**Wombats are the only known animals that produce cube-shaped faeces.**
+
+The cubes form inside the final section of the wombat's intestine, not at the anus. Research led by Georgia Institute of Technology and the University of Tasmania found that variations in the elasticity and thickness of the intestinal wall, combined with muscular contractions and the drying of the contents, help shape the faeces into distinct sides and edges.
+
+The shape may help the droppings remain in place when wombats use them to mark territory on rocks and logs. The research is a striking example of how biological form can emerge from the mechanical properties of living tissue.
