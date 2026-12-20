@@ -36,6 +36,63 @@ A system can process more requests per second while becoming less reliable. A te
 Use measurements to understand a system and make decisions. Do not optimize a metric after it has stopped representing the goal.
 
 **Practical takeaway:** For every metric, state the decision or insight it is meant to support.
+
+## 2026-12-16
+
+> “The criterion of reality is its intrinsic irrelevance.”
+
+— **Aldous Huxley**, *The Genius and the Goddess* (1955).
+
+**Explanation**
+
+Reality does not adjust itself to match our plans, preferences, or theories. A useful idea must survive contact with facts that may be inconvenient.
+
+In engineering, this means production behavior outranks architectural intent. In management, observed outcomes matter more than the appearance of progress. In personal decisions, evidence deserves more weight than a preferred narrative.
+
+**Practical takeaway:** Treat assumptions as hypotheses. Test them against observable evidence, especially when the result is uncomfortable.
+
+## 2026-12-17
+
+> “It's not the will to win that matters... Everyone has that. It's the will to prepare to win that matters.”
+
+— **Bear Bryant**, American football coach.
+
+**Explanation**
+
+Outcomes depend on preparation long before the decisive moment. Preparation includes deliberate practice, realistic rehearsal, feedback, and correcting weaknesses.
+
+For software teams, this can mean load testing before a traffic spike, rehearsing incident response, and validating recovery procedures instead of merely documenting them.
+
+**Practical takeaway:** Convert ambition into repeatable preparation. The quality of execution is often determined before execution begins.
+
+## 2026-12-18
+
+> “The first principle is that you must not fool yourself—and you are the easiest person to fool.”
+
+— **Richard P. Feynman**, 1974 Caltech commencement address.
+
+**Explanation**
+
+People naturally favor evidence that supports what they already believe. This confirmation bias can affect debugging, architecture reviews, estimates, and strategic decisions.
+
+A good investigation actively searches for evidence that could disprove its leading explanation. A good review makes assumptions explicit and gives alternatives a fair test.
+
+**Practical takeaway:** Before accepting a conclusion, ask what evidence would prove it wrong—and look for that evidence.
+
+## 2026-12-19
+
+> “Testing shows the presence, not the absence of bugs.”
+
+— **Edsger W. Dijkstra**, computer scientist.
+
+**Explanation**
+
+A passing test suite demonstrates that the tested cases behaved as expected. It does not prove that every possible input, state transition, concurrency interleaving, or failure mode is correct.
+
+Confidence comes from several complementary techniques: well-designed tests, static analysis, code review, production observability, fault injection, and sound design.
+
+**Practical takeaway:** Treat tests as evidence that reduces uncertainty, not as mathematical proof that a system is defect-free.
+
 ## 2026-12-20
 
 > “Simplicity is prerequisite for reliability.”
