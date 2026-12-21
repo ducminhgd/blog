@@ -69,3 +69,11 @@ This is an average across the entire planet, not the density of a solid surface.
 The cubes form inside the final section of the wombat's intestine, not at the anus. Research led by Georgia Institute of Technology and the University of Tasmania found that variations in the elasticity and thickness of the intestinal wall, combined with muscular contractions and the drying of the contents, help shape the faeces into distinct sides and edges.
 
 The shape may help the droppings remain in place when wombats use them to mark territory on rocks and logs. The research is a striking example of how biological form can emerge from the mechanical properties of living tissue.
+
+## 2026-12-22
+
+**Africa lies in all four hemispheres.**
+
+The Equator crosses the continent, dividing it into the Northern and Southern Hemispheres. The Prime Meridian also crosses Africa, dividing it into the Eastern and Western Hemispheres.
+
+As a result, mainland Africa has land in each of the four geographic hemispheres. This is a consequence of the continent's position across both the 0° latitude and 0° longitude lines.
