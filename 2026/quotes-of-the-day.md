@@ -120,3 +120,17 @@ Jane speaks against being treated as someone whose identity and choices can be d
 Its force is not simply rebellion. It is a claim that affection and respect cannot require the surrender of personhood. Relationships are healthier when both people retain agency, voice, and dignity.
 
 **Practical takeaway:** Respect does not mean control. A sound relationship leaves room for another person's independent judgment.
+
+## 2026-12-22
+
+> “We suffer more often in imagination than in reality.”
+
+— **Seneca**, *Moral Letters to Lucilius*, Letter 13.
+
+**Explanation**
+
+Anticipated problems can produce distress before the problems occur. The mind often treats uncertain outcomes as if they were already facts.
+
+Seneca's point is not to ignore genuine risks. It is to distinguish what has happened from what might happen, then respond to the evidence rather than to an imagined worst case.
+
+**Practical takeaway:** Separate facts from predictions. Prepare for plausible risks, but do not spend today's energy experiencing tomorrow's hypothetical difficulties.
