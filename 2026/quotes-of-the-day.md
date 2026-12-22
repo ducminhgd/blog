@@ -134,3 +134,20 @@ Anticipated problems can produce distress before the problems occur. The mind of
 Seneca's point is not to ignore genuine risks. It is to distinguish what has happened from what might happen, then respond to the evidence rather than to an imagined worst case.
 
 **Practical takeaway:** Separate facts from predictions. Prepare for plausible risks, but do not spend today's energy experiencing tomorrow's hypothetical difficulties.
+
+
+## 2026-12-23
+
+> “Lord, we know what we are but know not what we may be.”
+
+— **William Shakespeare**, *Hamlet*, Act 4, Scene 5 (spoken by Ophelia).
+
+![A theatrical silhouette beneath an open sky, representing unrealized possibilities](./media/20261223-quote-hamlet.svg)
+
+**Explanation**
+
+The line distinguishes present identity from future possibility. We know our current circumstances, habits, and limitations; we cannot fully know what experience, choice, and change may make of us.
+
+In the play, Ophelia speaks these words amid grief and disorientation. Read outside that dramatic context, the line still captures an important uncertainty: a person's future is not completely determined by their present condition.
+
+**Practical takeaway:** Treat your current state as a starting point, not a permanent definition. Leave room for learning, change, and outcomes you cannot yet predict.
