@@ -77,3 +77,14 @@ The shape may help the droppings remain in place when wombats use them to mark t
 The Equator crosses the continent, dividing it into the Northern and Southern Hemispheres. The Prime Meridian also crosses Africa, dividing it into the Eastern and Western Hemispheres.
 
 As a result, mainland Africa has land in each of the four geographic hemispheres. This is a consequence of the continent's position across both the 0° latitude and 0° longitude lines.
+
+
+## 2026-12-23
+
+**An octopus has three hearts.**
+
+Two branchial hearts pump blood through the gills. A third, systemic heart pumps oxygenated blood to the rest of the body. Octopus blood is blue because it uses the copper-containing oxygen-transport protein haemocyanin rather than the iron-containing haemoglobin found in human blood.
+
+![Scientific-style illustration of an octopus and its three-heart circulatory system](./media/20261223-fact-octopus.svg)
+
+The three-heart arrangement is shared by other cephalopods, including squids and cuttlefish. It is part of a circulatory system adapted to their physiology and active marine lifestyle.
