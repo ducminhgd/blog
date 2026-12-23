@@ -88,3 +88,14 @@ Two branchial hearts pump blood through the gills. A third, systemic heart pumps
 ![Scientific-style illustration of an octopus and its three-heart circulatory system](./media/20261223-fact-octopus.svg)
 
 The three-heart arrangement is shared by other cephalopods, including squids and cuttlefish. It is part of a circulatory system adapted to their physiology and active marine lifestyle.
+
+
+## 2026-12-24
+
+**Earth's December solstice occurred on December 21, 2026.**
+
+At the solstice, the Sun reached its southernmost apparent position relative to Earth's equator. The Northern Hemisphere therefore experienced its shortest daylight period of the year, while the Southern Hemisphere experienced its longest.
+
+![Earth's tilted axis showing opposite seasonal illumination in the two hemispheres](./media/20261224-fact-solstice.svg)
+
+The seasons are caused primarily by Earth's axial tilt of about 23.4 degrees, not by changes in Earth's distance from the Sun. After the December solstice, daylight gradually increases in the Northern Hemisphere and decreases in the Southern Hemisphere.
