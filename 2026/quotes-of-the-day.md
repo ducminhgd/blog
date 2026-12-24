@@ -166,3 +166,17 @@ In the play, Ophelia speaks these words amid grief and disorientation. Read outs
 Emma recognizes that warmth, compassion, and an affectionate manner can matter more in human relationships than intellectual sharpness alone. The observation is not an argument against intelligence; it is a reminder that ability without consideration can leave people feeling unseen.
 
 **Practical takeaway:** Measure good judgment partly by how it treats other people. Competence solves problems; kindness shapes the experience of working and living together.
+
+## 2026-12-25
+
+> “Let everything happen to you: beauty and terror. Just keep going.”
+>
+> — **Rainer Maria Rilke**, *The Book of Hours* (1905), Book I, poem 59; translation by Joanna Macy and Anita Barrows.
+
+![Abstract illustration of a winding path passing through light and shadow](./media/20261225-quote-rilke.svg)
+
+**Explanation**
+
+Rilke places joy and suffering within the same human experience. Neither emotion defines the whole of a life, and neither remains permanent. The instruction to continue is not a denial of difficulty. It is an invitation to remain open to experience without treating a painful moment as the final verdict.
+
+**Practical takeaway:** Allow difficult feelings to exist without letting them become your entire forecast. Keep moving through uncertainty, one considered step at a time.

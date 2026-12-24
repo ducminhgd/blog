@@ -99,3 +99,13 @@ At the solstice, the Sun reached its southernmost apparent position relative to 
 ![Earth's tilted axis showing opposite seasonal illumination in the two hemispheres](./media/20261224-fact-solstice.svg)
 
 The seasons are caused primarily by Earth's axial tilt of about 23.4 degrees, not by changes in Earth's distance from the Sun. After the December solstice, daylight gradually increases in the Northern Hemisphere and decreases in the Southern Hemisphere.
+
+## 2026-12-25
+
+**The first regularly scheduled steam passenger train in the United States began operating on December 25, 1830.**
+
+The *Best Friend of Charleston* made its initial run on the South Carolina Canal and Railroad Company line, travelling over the first six miles of track from Charleston. The railway was intended in part to help Charleston compete with Savannah in the cotton trade.
+
+![Historical-style illustration of an early steam locomotive travelling through the South Carolina countryside](./media/20261225-fact-first-train.svg)
+
+The event marked an early step in the development of scheduled rail passenger service in the United States. The Library of Congress records the date and the locomotive's inaugural run in its December 25 historical archive.
