@@ -109,3 +109,11 @@ The *Best Friend of Charleston* made its initial run on the South Carolina Canal
 ![Historical-style illustration of an early steam locomotive travelling through the South Carolina countryside](./media/20261225-fact-first-train.svg)
 
 The event marked an early step in the development of scheduled rail passenger service in the United States. The Library of Congress records the date and the locomotive's inaugural run in its December 25 historical archive.
+
+## 2026-12-26
+
+**The first Sydney to Hobart Yacht Race began on Boxing Day, 26 December 1945, with nine yachts.**
+
+![Illustration of sailing yachts leaving Sydney Harbour for an ocean race](./media/20261226-fact-sydney-hobart.svg)
+
+The event began as a proposed cruise to Hobart. British naval officer and sailor Captain John Illingworth suggested turning it into a race. The inaugural fleet set off from Sydney on 26 December 1945. The yacht *Rani*, skippered by Illingworth, won the first race and reached Hobart in January 1946. The annual 628-nautical-mile race later became one of Australia's best-known ocean-sailing events.
