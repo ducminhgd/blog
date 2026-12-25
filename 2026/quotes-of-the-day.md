@@ -180,3 +180,17 @@ Emma recognizes that warmth, compassion, and an affectionate manner can matter m
 Rilke places joy and suffering within the same human experience. Neither emotion defines the whole of a life, and neither remains permanent. The instruction to continue is not a denial of difficulty. It is an invitation to remain open to experience without treating a painful moment as the final verdict.
 
 **Practical takeaway:** Allow difficult feelings to exist without letting them become your entire forecast. Keep moving through uncertainty, one considered step at a time.
+
+## 2026-12-26
+
+> “I declare, after all, there is no enjoyment like reading!”
+>
+> — **Jane Austen**, *Pride and Prejudice* (1813), Chapter 11; spoken by Caroline Bingley.
+
+![Illustration of an open book beside a quiet reading lamp](./media/20261226-quote-reading.svg)
+
+**Explanation**
+
+The line is deliberately ironic. Caroline Bingley praises reading while trying to attract Mr. Darcy's attention, but the narration soon shows her abandoning her book when it fails to entertain her. Austen uses the moment to distinguish genuine interest from performative sophistication. The quote is therefore less a straightforward celebration of reading than a small study in social pretence.
+
+**Practical takeaway:** Interests reveal character through sustained attention and action, not through declarations. Enjoy a subject for its own sake rather than using it as a performance for others.
