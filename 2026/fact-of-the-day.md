@@ -117,3 +117,11 @@ The event marked an early step in the development of scheduled rail passenger se
 ![Illustration of sailing yachts leaving Sydney Harbour for an ocean race](./media/20261226-fact-sydney-hobart.svg)
 
 The event began as a proposed cruise to Hobart. British naval officer and sailor Captain John Illingworth suggested turning it into a race. The inaugural fleet set off from Sydney on 26 December 1945. The yacht *Rani*, skippered by Illingworth, won the first race and reached Hobart in January 1946. The annual 628-nautical-mile race later became one of Australia's best-known ocean-sailing events.
+
+## 2026-12-27
+
+**27 December is the International Day of Epidemic Preparedness, established by the United Nations General Assembly in 2020.**
+
+![Illustration of a public-health team reviewing disease surveillance data](./media/20261227-fact-epidemic-preparedness.svg)
+
+The observance highlights the need to prepare before an infectious-disease emergency occurs. Effective preparedness depends on sustained investment in public-health systems, trained health workers, surveillance, laboratories, clear public communication, and international cooperation. The World Health Organization emphasizes that early detection and coordinated response help prevent local outbreaks from becoming larger emergencies.
