@@ -194,3 +194,17 @@ Rilke places joy and suffering within the same human experience. Neither emotion
 The line is deliberately ironic. Caroline Bingley praises reading while trying to attract Mr. Darcy's attention, but the narration soon shows her abandoning her book when it fails to entertain her. Austen uses the moment to distinguish genuine interest from performative sophistication. The quote is therefore less a straightforward celebration of reading than a small study in social pretence.
 
 **Practical takeaway:** Interests reveal character through sustained attention and action, not through declarations. Enjoy a subject for its own sake rather than using it as a performance for others.
+
+## 2026-12-27
+
+> “They may forget what you said—but they will never forget how you made them feel.”
+>
+> — **Carl W. Buehner**, as recorded in *Richard Evans’ Quote Book* (1971).
+
+![Illustration of two people in conversation, with a warm light between them](./media/20261227-quote-empathy.svg)
+
+**Explanation**
+
+Communication is not only the transfer of information. Tone, attention, respect, and emotional safety shape how an interaction is experienced and remembered. A technically correct message can still damage trust when delivered with contempt; a difficult message can be accepted when delivered with honesty and care.
+
+**Practical takeaway:** Evaluate communication by both what it conveys and the effect it has on the other person. Clarity and consideration are complementary, not competing, goals.
