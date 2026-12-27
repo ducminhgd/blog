@@ -125,3 +125,11 @@ The event began as a proposed cruise to Hobart. British naval officer and sailor
 ![Illustration of a public-health team reviewing disease surveillance data](./media/20261227-fact-epidemic-preparedness.svg)
 
 The observance highlights the need to prepare before an infectious-disease emergency occurs. Effective preparedness depends on sustained investment in public-health systems, trained health workers, surveillance, laboratories, clear public communication, and international cooperation. The World Health Organization emphasizes that early detection and coordinated response help prevent local outbreaks from becoming larger emergencies.
+
+## 2026-12-28
+
+**On 28 December 1895, the Lumière brothers held their first commercial public screening of projected motion pictures at the Salon Indien of the Grand Café in Paris.**
+
+![Illustration of an 1890s audience watching a film projected onto a screen](./media/20261228-fact-lumiere-cinema.svg)
+
+The programme consisted of ten short films shown with the Cinématographe, a device that could record and project moving images. Admission was charged, making this a landmark in the emergence of cinema as a public commercial entertainment. Earlier private and professional demonstrations had already taken place, so the date marks the first paid public programme—not the first time moving images had ever been shown.
