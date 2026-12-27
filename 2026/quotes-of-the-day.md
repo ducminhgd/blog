@@ -208,3 +208,17 @@ The line is deliberately ironic. Caroline Bingley praises reading while trying t
 Communication is not only the transfer of information. Tone, attention, respect, and emotional safety shape how an interaction is experienced and remembered. A technically correct message can still damage trust when delivered with contempt; a difficult message can be accepted when delivered with honesty and care.
 
 **Practical takeaway:** Evaluate communication by both what it conveys and the effect it has on the other person. Clarity and consideration are complementary, not competing, goals.
+
+## 2026-12-28
+
+> “There is nothing either good or bad, but thinking makes it so.”
+>
+> — **William Shakespeare**, *Hamlet*, Act 2, Scene 2 (c. 1600–1601).
+
+![Illustration of a person looking through a window at the same landscape under changing light](./media/20261228-quote-perspective.svg)
+
+**Explanation**
+
+Hamlet says this while explaining that Denmark feels like a prison to him, although it is not inherently so for his companions. The line does not mean that facts are imaginary or that every situation is equally good. It points to the role interpretation plays in shaping experience: the same circumstances can carry different meanings depending on a person's expectations, fears, and values.
+
+**Practical takeaway:** Separate an event from the story you attach to it. Examine your interpretation before treating it as an objective description of reality.
