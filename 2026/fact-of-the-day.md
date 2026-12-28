@@ -133,3 +133,12 @@ The observance highlights the need to prepare before an infectious-disease emerg
 ![Illustration of an 1890s audience watching a film projected onto a screen](./media/20261228-fact-lumiere-cinema.svg)
 
 The programme consisted of ten short films shown with the Cinématographe, a device that could record and project moving images. Admission was charged, making this a landmark in the emergence of cinema as a public commercial entertainment. Earlier private and professional demonstrations had already taken place, so the date marks the first paid public programme—not the first time moving images had ever been shown.
+
+## 2026-12-29
+
+**On 29 December 1170, Archbishop Thomas Becket was murdered in Canterbury Cathedral, England.**
+
+![Illustration of the medieval arches of Canterbury Cathedral](./media/20261229-fact-becket.svg)
+
+Becket's death followed a prolonged conflict with King Henry II over the authority of the Crown and the Church. The killing transformed Becket into a revered martyr. He was canonised in 1173, and his shrine later made Canterbury one of medieval Europe's major pilgrimage destinations. The episode also became a lasting example of the political consequences of conflict between religious and secular authority.
+
