@@ -222,3 +222,19 @@ Communication is not only the transfer of information. Tone, attention, respect,
 Hamlet says this while explaining that Denmark feels like a prison to him, although it is not inherently so for his companions. The line does not mean that facts are imaginary or that every situation is equally good. It points to the role interpretation plays in shaping experience: the same circumstances can carry different meanings depending on a person's expectations, fears, and values.
 
 **Practical takeaway:** Separate an event from the story you attach to it. Examine your interpretation before treating it as an objective description of reality.
+
+## 2026-12-29
+
+> “Tell me, what is it you plan to do
+> with your one wild and precious life?”
+>
+> — **Mary Oliver**, “The Summer Day,” *New and Selected Poems* (1992).
+
+![Illustration of a grasshopper resting among blades of grass beneath an open sky](./media/20261229-quote-wild-life.svg)
+
+**Explanation**
+
+Oliver's question follows a close observation of an ordinary grasshopper. The poem moves from attention to the natural world toward a question about how we spend a finite life. Its force is not a demand for constant achievement. It asks whether our days reflect what we genuinely value, or disappear into habit and distraction.
+
+**Practical takeaway:** Make deliberate room for what gives life meaning. Attention is a choice; so is how you use the time that attention reveals.
+
