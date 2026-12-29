@@ -238,3 +238,19 @@ Oliver's question follows a close observation of an ordinary grasshopper. The po
 
 **Practical takeaway:** Make deliberate room for what gives life meaning. Attention is a choice; so is how you use the time that attention reveals.
 
+## 2026-12-30
+
+> “You have power over your mind—not outside events. Realize this, and you will find strength.”
+>
+> — **Marcus Aurelius**, *Meditations*, 12.36 (translation by George Long).
+
+![Illustration of a calm figure standing beneath a stormy sky, with a clear circle of light around their head](./media/20261230-quote-inner-freedom.svg)
+
+**Explanation**
+
+Marcus Aurelius distinguishes what belongs to our agency from what does not. Other people's decisions, external disruptions, and chance events cannot be fully controlled. Our judgments, choices, and responses remain areas where deliberate effort matters.
+
+This is not an instruction to suppress emotion or accept injustice passively. It is a method for directing attention toward the next useful action instead of spending energy trying to command outcomes beyond our control.
+
+**Practical takeaway:** Identify what you can influence, act on it, and avoid treating every external outcome as a measure of your own success.
+
