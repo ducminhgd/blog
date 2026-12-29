@@ -142,3 +142,13 @@ The programme consisted of ten short films shown with the Cinématographe, a dev
 
 Becket's death followed a prolonged conflict with King Henry II over the authority of the Crown and the Church. The killing transformed Becket into a revered martyr. He was canonised in 1173, and his shrine later made Canterbury one of medieval Europe's major pilgrimage destinations. The episode also became a lasting example of the political consequences of conflict between religious and secular authority.
 
+## 2026-12-30
+
+**On 30 December 1922, the First Congress of Soviets of the USSR adopted the declaration and treaty that established the Union of Soviet Socialist Republics.**
+
+![Illustration of the 1922 founding documents on a desk with a map of the four founding republics](./media/20261230-fact-ussr-founding.svg)
+
+The founding union brought together the Russian, Ukrainian, Byelorussian, and Transcaucasian Soviet republics. The Transcaucasian federation then comprised Georgia, Armenia, and Azerbaijan. The new state was structured as a federation with union-level institutions. Its first constitution was approved later, on 31 January 1924.
+
+The date marks the formal establishment of the USSR through the founding declaration and treaty, rather than the beginning of the Russian Revolution or the earlier formation of the individual Soviet republics.
+
