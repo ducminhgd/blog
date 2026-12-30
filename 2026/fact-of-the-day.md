@@ -152,3 +152,13 @@ The founding union brought together the Russian, Ukrainian, Byelorussian, and Tr
 
 The date marks the formal establishment of the USSR through the founding declaration and treaty, rather than the beginning of the Russian Revolution or the earlier formation of the individual Soviet republics.
 
+
+## 2026-12-31
+
+**On December 31, 1879, Thomas Edison publicly demonstrated his incandescent electric lighting system at Menlo Park, New Jersey.**
+
+![Historical-style illustration of incandescent lamps illuminating Edison's Menlo Park laboratory on New Year's Eve](./media/20261231-fact-edison.svg)
+
+The demonstration illuminated Edison's laboratory and nearby areas with dozens of electric lamps. It helped bring public attention to a practical lighting system, but it was not the invention of the first electric light: earlier inventors had already developed electric lamps. Edison's work focused on making incandescent lighting practical as part of a broader system that included generation and distribution of electricity.
+
+**Why it mattered:** Electric lighting became more than a laboratory curiosity when it could be demonstrated as a usable system. The event helped build public confidence in the infrastructure that would support widespread electrification.
