@@ -254,3 +254,19 @@ This is not an instruction to suppress emotion or accept injustice passively. It
 
 **Practical takeaway:** Identify what you can influence, act on it, and avoid treating every external outcome as a measure of your own success.
 
+
+## 2026-12-31
+
+> “Waste no more time arguing what a good man should be. Be one.”
+
+— **Marcus Aurelius**, *Meditations*, 10.16 (translation by Gregory Hays).
+
+![Minimalist illustration of a person taking a purposeful step from a page of written plans into an open landscape](./media/20261231-quote-action.svg)
+
+**Explanation**
+
+Marcus Aurelius shifts the focus from abstract discussion to conduct. It is easy to debate principles, describe values, or design an ideal version of ourselves. The harder test is whether those values appear in ordinary decisions.
+
+The passage does not reject reflection. It asks reflection to produce action. Integrity becomes visible through repeated behavior: keeping commitments, treating people fairly, doing necessary work, and correcting mistakes.
+
+**Practical takeaway:** Choose one value you want to embody. Identify one concrete action that demonstrates it today.
