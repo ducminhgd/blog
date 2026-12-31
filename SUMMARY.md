@@ -16,6 +16,10 @@
   - [Wombats produce cube-shaped feces. They are the only known animals to do this.](./2026/20261127_daily-fact.md)
   - [Greenland sharks can live for more than 400 years](./2026/20261128_daily-fact.md)
 
+- 2027
+  - [Quotes of the day](./2027/quotes-of-the-day.md)
+  - [Facts of the day](./2027/fact-of-the-day.md)
+
 - 2026
   - [Quotes of the day](./2026/quotes-of-the-day.md)
   - [Facts of the day](./2026/fact-of-the-day.md)
