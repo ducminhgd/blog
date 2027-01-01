@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><radialGradient id="space"><stop stop-color="#263b62"/><stop offset="1" stop-color="#101827"/></radialGradient></defs>
+<rect width="1200" height="675" fill="url(#space)"/>
+<g fill="#fff"><circle cx="120" cy="100" r="3"/><circle cx="280" cy="210" r="2"/><circle cx="420" cy="90" r="3"/><circle cx="760" cy="120" r="2"/><circle cx="1040" cy="190" r="3"/><circle cx="930" cy="500" r="2"/><circle cx="180" cy="490" r="2"/><circle cx="520" cy="560" r="3"/></g>
+<circle cx="170" cy="390" r="125" fill="#3978a8"/><path d="M80 330Q160 270 240 330T300 420Q220 485 110 450Z" fill="#4f9b75"/>
+<circle cx="1010" cy="260" r="75" fill="#c7b9a2"/><path d="M950 220Q1000 190 1055 235T1080 300Q1020 340 960 290Z" fill="#a79a88"/>
+<g transform="translate(600 320)" stroke="#dce4ec" stroke-width="7" fill="#c6d0d8"><circle r="62"/><path d="M-130 0H130M0 -120V120M-90 -90L90 90M90 -90L-90 90" fill="none"/><rect x="-42" y="-42" width="84" height="84" fill="#7d8e9c"/><path d="M-160 -25L-225 -70M160 25L225 70" fill="none"/></g>
+<path d="M320 390Q470 250 540 315" stroke="#e5c47b" stroke-width="4" stroke-dasharray="12 12" fill="none"/>
+<g fill="#fff" font-family="Georgia,serif" text-anchor="middle"><text x="600" y="590" font-size="36">Luna 1 · 2 January 1959</text><text x="600" y="630" font-size="21">The first spacecraft to reach escape velocity</text></g>
+</svg>

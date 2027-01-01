@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#f2efe8"/>
+<g fill="none" stroke="#34495e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M600 330 C480 220 360 230 250 285 L250 470 C370 420 490 430 600 520 C710 430 830 420 950 470 L950 285 C840 230 720 220 600 330Z" fill="#fffdf8"/>
+<path d="M600 330V520 M290 320C390 290 480 320 555 365 M290 375C390 345 480 375 555 420 M910 320C810 290 720 320 645 365 M910 375C810 345 720 375 645 420"/>
+<path d="M600 150L600 225 M420 175L475 245 M780 175L725 245 M320 520L260 565 M880 520L940 565" stroke="#b87942"/>
+<circle cx="600" cy="115" r="35" fill="#e7c98b" stroke="#b87942"/>
+<circle cx="350" cy="150" r="18" fill="#d5e1e8"/><circle cx="850" cy="150" r="18" fill="#d5e1e8"/>
+<path d="M350 150L475 245 M850 150L725 245 M600 150L600 330" stroke-dasharray="8 12"/>
+</g>
+<g fill="#34495e" font-family="Georgia,serif" text-anchor="middle"><text x="600" y="600" font-size="34">Knowledge connects disciplines</text><text x="600" y="640" font-size="20">Curiosity builds bridges between ideas</text></g>
+</svg>
